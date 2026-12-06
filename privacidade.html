@@ -8,18 +8,22 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header>
-  <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M8 9h2v6H8z M11 6h2v12h-2z M14 9h2v6h-2z"/></svg> MyOwnMic</a>
-  <nav>
-    <a href="./">Início</a>
-    <a href="windows.html">Windows</a>
-    <a href="privacidade.html" aria-current="page">Privacidade</a>
-  </nav>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M8 9h2v6H8z M11 6h2v12h-2z M14 9h2v6h-2z"/></svg><span>MyOwnMic</span></a>
+    <nav aria-label="Páginas">
+      <a href="./">Início</a>
+      <a href="windows.html">Windows</a>
+      <a href="privacidade.html" aria-current="page">Privacidade</a>
+    </nav>
+  </div>
 </header>
-<main>
-<h1>Política de privacidade</h1>
-<p class="lead">Vale para o app MyOwnMic para Android e para o receptor MyOwnMic para Windows. Atualizada em 6 de dezembro de 2026.</p>
-<div class="panel">
+<main class="wrap">
+<div class="page-head">
+  <h1>Política de privacidade</h1>
+  <p class="lead">Vale para o app MyOwnMic para Android e para o receptor MyOwnMic para Windows. Atualizada em 6 de dezembro de 2026.</p>
+</div>
+<div class="prose">
   <h2>Áudio</h2>
   <p>O app usa o microfone do Android para transmitir sua voz em tempo real ao receptor Windows que você parear. O áudio vai pela rede local ou pelo cabo USB, em uma conexão criptografada, e não sai do celular e do PC. Para achar o PC, o app manda um aviso na rede local que só o receptor pareado responde. A captura começa após sua ação e pode continuar com a tela apagada; você encerra a transmissão no app ou pela notificação do Android.</p>
   <p>O desenvolvedor não recebe as transmissões. O app e o receptor não salvam arquivos de áudio. Programas que você escolher no Windows, como Discord ou OBS, podem usar, transmitir ou gravar o áudio conforme as regras deles.</p>
@@ -34,6 +38,13 @@
   <p>Você pode revogar o acesso à câmera ou ao microfone nas configurações do Android a qualquer momento. Para pedidos previstos na LGPD ou dúvidas sobre esta política, escreva para <a href="mailto:developer.undefiapps@gmail.com">developer.undefiapps@gmail.com</a>.</p>
 </div>
 </main>
-<footer>MyOwnMic · Contato: <a href="mailto:developer.undefiapps@gmail.com">developer.undefiapps@gmail.com</a></footer>
+<footer>
+  <div class="wrap">
+    <span>MyOwnMic</span>
+    <a href="windows.html">Guia do Windows</a>
+    <a href="privacidade.html">Privacidade</a>
+    <a class="spacer" href="mailto:developer.undefiapps@gmail.com">developer.undefiapps@gmail.com</a>
+  </div>
+</footer>
 </body>
 </html>

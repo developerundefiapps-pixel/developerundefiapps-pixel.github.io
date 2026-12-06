@@ -4,45 +4,88 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Configurar o Windows · MyOwnMic</title>
-<meta name="description" content="Como instalar o receptor do MyOwnMic e escolher o microfone no Discord ou OBS.">
+<meta name="description" content="Como instalar o receptor do MyOwnMic no Windows e conectar o celular pelo Wi-Fi ou por cabo USB.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header>
-  <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M8 9h2v6H8z M11 6h2v12h-2z M14 9h2v6h-2z"/></svg> MyOwnMic</a>
-  <nav>
-    <a href="./">Início</a>
-    <a href="windows.html" aria-current="page">Windows</a>
-    <a href="privacidade.html">Privacidade</a>
-  </nav>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M8 9h2v6H8z M11 6h2v12h-2z M14 9h2v6h-2z"/></svg><span>MyOwnMic</span></a>
+    <nav aria-label="Páginas">
+      <a href="./">Início</a>
+      <a href="windows.html" aria-current="page">Windows</a>
+      <a href="privacidade.html">Privacidade</a>
+    </nav>
+  </div>
 </header>
-<main>
-<h1>Configurar o Windows</h1>
-<p class="lead">O receptor recebe a voz do celular e a entrega ao Windows como um microfone.</p>
-<div class="panel">
-  <h2>Instalação</h2>
-  <ol>
-    <li>Baixe o <a href="https://github.com/developerundefiapps-pixel/MyOwnMic/releases/latest/download/MyOwnMic-Setup.exe">instalador do MyOwnMic para Windows</a> (Windows 10 ou 11, 64 bits).</li>
-    <li>Abra o arquivo. Se aparecer “O Windows protegeu o computador”, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. O aviso aparece porque o instalador ainda não tem assinatura digital.</li>
-    <li>Se o <a href="https://vb-audio.com/Cable/">VB-CABLE</a> ainda não estiver no PC, deixe marcada a opção que o baixa do site da VB-Audio. É o driver gratuito que cria o microfone virtual. Depois, reinicie o Windows quando o instalador pedir.</li>
-    <li>Abra o <strong>MyOwnMic</strong> pelo menu Iniciar.</li>
-  </ol>
-  <h2>Conectar o celular</h2>
-  <ol>
-    <li>Deixe o celular e o PC na mesma rede Wi-Fi, ou ligue os dois por cabo USB (veja abaixo).</li>
-    <li>No app, toque em <strong>Escanear QR code</strong> e aponte para o código mostrado no receptor.</li>
-    <li>No Discord, OBS ou gravador, escolha <strong>Microfone MyOwnMic</strong> (ou <strong>CABLE Output</strong>) como microfone.</li>
-  </ol>
-  <h2>Pelo cabo USB</h2>
-  <p>O pareamento continua pelo QR code. Depois dele, o app usa o cabo sempre que ele estiver ligado e volta para o Wi-Fi quando você o tira. Há dois jeitos:</p>
-  <ul>
-    <li><strong>Ancoragem USB</strong>: em Configurações › Conexões do Android, ative a Ancoragem USB. Funciona sem Wi-Fi. Enquanto ela estiver ligada, o Windows pode usar a internet do celular.</li>
-    <li><strong>Depuração USB</strong>: ative as Opções do desenvolvedor e a Depuração USB no Android. O receptor configura o cabo sozinho; na primeira vez, toque em <strong>Permitir</strong> no aviso do celular. É o jeito com menor atraso.</li>
-  </ul>
-  <h2>Se não conectar</h2>
-  <p>Confira se o celular não está numa rede de convidados. Se o PC tiver mais de uma placa de rede, escolha o endereço certo na aba <strong>Rede e áudio</strong> do receptor. O receptor usa a porta TCP 49333.</p>
+
+<main class="wrap">
+<div class="page-head">
+  <h1>Configurar o Windows</h1>
+  <p class="lead">O receptor recebe a voz do celular e a entrega ao Windows como um microfone.</p>
+  <div class="actions">
+    <a class="button primary" href="https://github.com/developerundefiapps-pixel/MyOwnMic/releases/latest/download/MyOwnMic-Setup.exe">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Baixar o instalador</a>
+  </div>
+  <p class="small">Windows 10 ou 11, 64 bits. Cerca de 40 MB.</p>
 </div>
+
+<section>
+  <h2>Instalação</h2>
+  <ol class="steps">
+    <li>
+      <h3>Abra o instalador</h3>
+      <p>Confirme a permissão de administrador. Ela serve para instalar o driver, liberar o receptor no Firewall e dar nome ao microfone.</p>
+      <p class="note">Se aparecer <strong>O Windows protegeu o computador</strong>, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. O aviso aparece porque o instalador ainda não tem assinatura digital.</p>
+    </li>
+    <li>
+      <h3>Deixe o VB-CABLE marcado</h3>
+      <p>Se o <a href="https://vb-audio.com/Cable/">VB-CABLE</a> ainda não estiver no PC, o instalador oferece baixá-lo do site da VB-Audio. É o driver gratuito que cria o microfone virtual. Reinicie o Windows quando ele pedir.</p>
+    </li>
+    <li>
+      <h3>Abra o MyOwnMic</h3>
+      <p>Pelo menu Iniciar. O QR code de pareamento aparece na tela.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Conectar o celular</h2>
+  <ol class="steps">
+    <li><h3>Use a mesma rede ou um cabo</h3><p>Celular e PC no mesmo Wi-Fi, ou ligados por cabo USB (veja abaixo).</p></li>
+    <li><h3>Escaneie o QR code</h3><p>No app, toque em <strong>Escanear QR code</strong> e aponte para o código do receptor.</p></li>
+    <li><h3>Escolha o microfone</h3><p>No Discord, OBS ou gravador, selecione <strong>Microfone MyOwnMic</strong> (ou <strong>CABLE Output</strong>).</p></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Pelo cabo USB</h2>
+  <p>O pareamento continua pelo QR code. Depois dele, o app usa o cabo sempre que ele estiver ligado e volta para o Wi-Fi quando você o tira.</p>
+  <div class="features">
+    <div>
+      <h3>Ancoragem USB</h3>
+      <p>Em Configurações › Conexões do Android, ative a Ancoragem USB. Funciona sem Wi-Fi. Enquanto ela estiver ligada, o Windows pode usar a internet do celular.</p>
+    </div>
+    <div>
+      <h3>Depuração USB</h3>
+      <p>Ative as Opções do desenvolvedor e a Depuração USB no Android. O receptor configura o cabo sozinho; na primeira vez, toque em <strong>Permitir</strong> no celular. É o jeito com menor atraso.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Se não conectar</h2>
+  <p>Confira se o celular não está numa rede de convidados. Se o PC tiver mais de uma placa de rede, escolha o endereço certo na aba <strong>Rede e áudio</strong> do receptor. O receptor usa a porta 49333.</p>
+</section>
 </main>
-<footer>MyOwnMic · Contato: <a href="mailto:developer.undefiapps@gmail.com">developer.undefiapps@gmail.com</a></footer>
+
+<footer>
+  <div class="wrap">
+    <span>MyOwnMic</span>
+    <a href="windows.html">Guia do Windows</a>
+    <a href="privacidade.html">Privacidade</a>
+    <a class="spacer" href="mailto:developer.undefiapps@gmail.com">developer.undefiapps@gmail.com</a>
+  </div>
+</footer>
 </body>
 </html>
