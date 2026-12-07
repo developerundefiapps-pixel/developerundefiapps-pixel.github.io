@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up Windows · MyOwnMic</title>
+<meta name="description" content="How to install the MyOwnMic receiver on Windows and connect your phone over Wi-Fi or USB cable.">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" hreflang="pt-BR" href="https://developerundefiapps-pixel.github.io/windows.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M8 9h2v6H8z M11 6h2v12h-2z M14 9h2v6h-2z"/></svg><span>MyOwnMic</span></a>
+    <nav aria-label="Pages">
+      <a href="./">Home</a>
+      <a href="windows.html" aria-current="page">Windows</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="../windows.html" lang="pt-BR" hreflang="pt-BR" aria-label="Versão em português">PT</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<div class="page-head">
+  <h1>Set up Windows</h1>
+  <p class="lead">The receiver takes your voice from the phone and hands it to Windows as a microphone.</p>
+  <div class="actions">
+    <a class="button primary" href="https://github.com/developerundefiapps-pixel/MyOwnMic/releases/latest/download/MyOwnMic-Setup.exe">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download the installer</a>
+  </div>
+  <p class="small">Windows 10 or 11, 64-bit. About 40 MB.</p>
+</div>
+
+<section>
+  <h2>Installation</h2>
+  <ol class="steps">
+    <li>
+      <h3>Open the installer</h3>
+      <p>Confirm the administrator prompt. It's needed to install the driver, allow the receiver through the Firewall and name the microphone.</p>
+      <p class="note">If you see <strong>Windows protected your PC</strong>, click <strong>More info</strong> and then <strong>Run anyway</strong>. The warning appears because the installer doesn't have a digital signature yet.</p>
+    </li>
+    <li>
+      <h3>Keep VB-CABLE checked</h3>
+      <p>If <a href="https://vb-audio.com/Cable/">VB-CABLE</a> isn't on your PC yet, the installer offers to download it from the VB-Audio website. It's the free driver that creates the virtual microphone. Restart Windows when asked.</p>
+    </li>
+    <li>
+      <h3>Open MyOwnMic</h3>
+      <p>From the Start menu. The pairing QR code appears on screen.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Connect your phone</h2>
+  <ol class="steps">
+    <li><h3>Use the same network or a cable</h3><p>Phone and PC on the same Wi-Fi, or connected by USB cable (see below).</p></li>
+    <li><h3>Scan the QR code</h3><p>In the app, tap <strong>Scan QR code</strong> and point it at the receiver's code.</p></li>
+    <li><h3>Choose the microphone</h3><p>In Discord, OBS or your recorder, select <strong>MyOwnMic Microphone</strong> (or <strong>CABLE Output</strong>).</p></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Over USB cable</h2>
+  <p>Pairing still uses the QR code. After that, the app picks the path by itself: it uses the cable whenever it's plugged in, switches to the cable when you plug it in mid-stream (with USB debugging) and goes back to Wi-Fi when you unplug it. The Connection section in the app shows the path in use.</p>
+  <div class="features">
+    <div>
+      <h3>USB tethering</h3>
+      <p>In Android Settings › Connections, turn on USB tethering. It works without Wi-Fi. While it's on, Windows may use the phone's internet connection.</p>
+    </div>
+    <div>
+      <h3>USB debugging</h3>
+      <p>Turn on Developer options and USB debugging on Android. The receiver sets up the cable by itself; the first time, tap <strong>Allow</strong> on the phone. This is the lowest-delay option.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Hear the PC</h2>
+  <p>In the app, turn on <strong>Hear the PC</strong> to play the sound Windows is playing on your phone, like the call or a video. The receiver sends whatever comes out of the Windows default sound output, at the phone's media volume. Use headphones so the microphone doesn't pick that sound back up.</p>
+</section>
+
+<section>
+  <h2>If it doesn't connect</h2>
+  <p>Check that the phone isn't on a guest network. If the PC has more than one network adapter, choose the right address on the receiver's <strong>Network and audio</strong> tab. The receiver uses port 49333.</p>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>MyOwnMic</span>
+    <a href="windows.html">Windows guide</a>
+    <a href="privacy.html">Privacy</a>
+    <a class="spacer" href="mailto:developer.undefiapps@gmail.com">developer.undefiapps@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
